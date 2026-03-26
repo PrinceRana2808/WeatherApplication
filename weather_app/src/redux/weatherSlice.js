@@ -1,7 +1,7 @@
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
 import axios from 'axios';
 
-const API_KEY = 'bd5e378503939ddaee76f12ad7a97608'; 
+const API_KEY = process.env.REACT_APP_OPENWEATHERMAP_API_KEY;
 const BASE_URL = 'https://api.openweathermap.org/data/2.5';
 export const fetchWeatherByCity = createAsyncThunk(
     'weather/fetchByCity',
